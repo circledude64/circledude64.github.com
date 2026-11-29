@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <style>
+      body{background-color: #000000; margin: 0;}
+  .meatball {
+  padding: 20px 40px;
+  width: 350px;
+  transition: width 1s ease;
+}.meatball:hover{
+width: 380px;
+  }
+    
+  .c{
+  display: flex;
+  justify-content: center; /* Center horizontally */
+  align-items: center;     /* Center vertically */
+  height: calc(100vh - 180px);.t{background-color: 985b36}
+}
+    </style>
+  </head>
+  <body>
+<p class="t">meatball.</p>
+<div class="c"><img src="MEATBALL.png" alt="meatball" class="meatball" onclick="playSound()"></div>
+    <audio id="ss" src="runningwithmeatballs.mp3"></audio>
+
+  </body>
+  <script>
+  function playSound() {
+    document.getElementById("ss").play();
+  }
+</script>
+</html>
