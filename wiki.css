@@ -241,3 +241,8 @@ tbody > tr > td:first-child, tbody > tr > th:first-child{
 	background-color: var(--white);
 	border-radius: 0px;
 }
+
+#sg{
+	background-image: linear-gradient(180deg, #9c00ff, #6400a2);
+	border-image: linear-gradient(0deg, #9c00ff, #6400a2) 1;
+}
