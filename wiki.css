@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Chango&display=swap');
+
 :root{
 	--black: black;
 	--white: white;
@@ -90,20 +92,20 @@ article .title:hover{
 	padding: 8px;
 	min-width: 120px;
 }
+
+.title-wiki1, .title-wiki2, .title-wiki3{font-weight: normal;}
+
 .title-wiki1{
-	font-size: 2em; padding: 0 0 8px 0;
-	font-weight: normal;
-	padding-bottom: 0;
+	font-size: 2em;
+	padding-bottom: 4px;
 }
 .title-wiki2{
-	font-size: 1.7em; padding: 12px 0 0px 0;
-	font-weight: normal;
-	padding-bottom: 0;
+    font-size: 1.7em;
+    padding-top: 12px;
 }
 .title-wiki3{
-	font-size: 1.35em; padding: 12px 0 0px 0;
-	font-weight: normal;
-	padding-bottom: 0;
+	font-size: 1.35em;
+	padding-top: 12px;
 }
 
 #w{
@@ -242,7 +244,13 @@ tbody > tr > td:first-child, tbody > tr > th:first-child{
 	border-radius: 0px;
 }
 
-#sg{
+.sg{
 	background-image: linear-gradient(180deg, #9c00ff, #6400a2);
 	border-image: linear-gradient(0deg, #9c00ff, #6400a2) 1;
+}
+
+#bpwiki{
+	font-family: 'Chango', cursive;
+	font-size: 33px;
+	-webkit-text-stroke: 1px #333;
 }
